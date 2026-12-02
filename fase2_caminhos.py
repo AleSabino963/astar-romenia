@@ -52,7 +52,6 @@ def mostrar_g_h_f(caminho):
         print(f'  {cidade:<15} {g:>5} {h:>5} {f:>5}') # Alinhamento de cada item, < esquerda, > direita, :n caracteres reservados, preenchendo com espaços quando vazio, para manter alinhado.
 
 
-
 print('\nValores ao longo do caminho por Fagaras:')
 mostrar_g_h_f(por_fagaras)
 

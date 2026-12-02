@@ -4,7 +4,6 @@
 
 from Mapa import mapa_romenia, heuristica_bucareste
 
-
 def custo_da_estrada(origem, destino):
     """Devolve os km da estrada origem -> destino, ou None se ela não existe."""
     for vizinho, custo in mapa_romenia[origem]:
@@ -20,15 +19,13 @@ def custo_do_caminho(caminho):
     return total
 
 
-
 cidades = ['Arad', 'Timisoara', 'Lugoj', 'Mehadia', 'Drobeta', 'Craiova', 'Pitesti', 'Bucharest']
-
 
 print('\nCaminho pelas cidades:', ' -> '.join(cidades))
 print('Custo =', custo_do_caminho(cidades), 'km')
 
 
-#2 -  Chame mostrar_g_h_f para esse caminho. Em que cidade o f passa de 418?
+# 2 -  Chame mostrar_g_h_f para esse caminho. Em que cidade o f passa de 418?
 
 def mostrar_g_h_f(caminho):
     """Para cada cidade do caminho imprime g (já andado), h (falta) e f = g + h."""
@@ -39,4 +36,3 @@ def mostrar_g_h_f(caminho):
         h = heuristica_bucareste[cidade]
         f = g + h
         print(f'  {cidade:<15} {g:>5} {h:>5} {f:>5}')
-

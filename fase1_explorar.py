@@ -2,6 +2,7 @@
 # fase1_explorar.py — Fase 1: navegar nos dados, sem nenhuma busca ainda.
 # Rode com: python fase1_explorar.py
 
+
 # ----- PASSO 1: trazer os dados do arquivo mapa.py -----
 from Mapa import mapa_romenia, heuristica_bucareste
 
@@ -49,5 +50,3 @@ print('Para cada vizinho de Arad: custo da estrada e h(vizinho)') #Mostra o tít
 for vizinho, custo in mapa_romenia['Arad']: #Laço de repetição que percorre a lista de tuplas vizinhos_arad, desempacotando cada tupla em duas variáveis respectivamente: vizinho(nome 0) e custo(distancia 1).
     h = heuristica_bucareste[vizinho] #Adiciona o valor da heurística de cada vizinho para a variável h.
     print(f'  {vizinho:<10} estrada = {custo:>3} km   h = {h:>3} km') #Lista cada resultado do laço de repetição, organizando o texto para exibição.
-
-

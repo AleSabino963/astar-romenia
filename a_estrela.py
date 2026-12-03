@@ -34,12 +34,11 @@ def busca_a_estrela(inicio, objetivo, grafo, heuristica, mostrar=True):
     while fronteira:
         iteracao += 1
         fronteira.sort(key=lambda no: no[0])
-        h_zero = {c: 0 for c in mapa_romenia}
         f_atual, g_atual, cidade_atual, caminho = fronteira.pop(0)
 
         if mostrar:
             print(f'{iteracao}. Expandindo: {cidade_atual} | '
-                  f'g = {g_atual}, h = {h_zero[cidade_atual]} '
+                  f'g = {g_atual}, h = {heuristica[cidade_atual]} '
                   f'-> f = {f_atual}')
             
         if cidade_atual == objetivo:

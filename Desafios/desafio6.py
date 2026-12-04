@@ -1,6 +1,10 @@
 #Desafios do Arnaldo
 
 # 1 - Troque a heurística por zero: crie h_zero = {c: 0 for c in mapa_romenia} e passe-a para a busca.
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from Mapa import mapa_romenia, heuristica_bucareste
 

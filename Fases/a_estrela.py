@@ -6,6 +6,10 @@
 #   g(n): km já percorridos desde a origem até n (custo real)
 #   h(n): km em linha reta de n até Bucareste (estimativa, heurística)
 #   f(n): estimativa do custo total do caminho que passa por n
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 # ----- PASSO 1: importar os dados ----
 from Mapa import mapa_romenia, heuristica_bucareste

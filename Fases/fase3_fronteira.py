@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*
 # fase3_fronteira.py — Fase 3: o nó de busca e a fronteira, feitos à mão.
 # Rode com:  python fase3_fronteira.py
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 # ----- PASSO 1: importar os dados ----
 from Mapa import mapa_romenia, heuristica_bucareste

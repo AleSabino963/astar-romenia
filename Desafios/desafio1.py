@@ -1,6 +1,10 @@
 #Desafios do Arnaldo
 
 # 1 - Imprima as cidades que têm exatamente 1 estrada
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from Mapa import mapa_romenia, heuristica_bucareste
 

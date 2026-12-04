@@ -1,6 +1,10 @@
 #Desafios do Arnaldo
 
 # 1 - Mude a ordenação para key=lambda no: heuristica_bucareste[no[2]] (só h).
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 """
 from Mapa import mapa_romenia, heuristica_bucareste

@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*
 # fase5_busca.py — Fase 5: o laço while que repete a expansão até chegar.
 # Rode com:  python fase5_busca.py
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 # ----- PASSO 1: importar os dados ----
 from Mapa import mapa_romenia, heuristica_bucareste

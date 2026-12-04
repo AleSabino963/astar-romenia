@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 # fase1_explorar.py — Fase 1: navegar nos dados, sem nenhuma busca ainda.
 # Rode com: python fase1_explorar.py
+import sys
+import os
 
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 # ----- PASSO 1: trazer os dados do arquivo mapa.py -----
 from Mapa import mapa_romenia, heuristica_bucareste

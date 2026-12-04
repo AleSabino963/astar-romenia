@@ -1,6 +1,10 @@
 #Desafios do Arnaldo
 
 # 1 - Calcule o custo de Arad → Timisoara → Lugoj → Mehadia → Drobeta → Craiova → Pitesti → Bucharest
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from Mapa import mapa_romenia, heuristica_bucareste
 

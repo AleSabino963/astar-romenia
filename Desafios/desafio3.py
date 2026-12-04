@@ -1,6 +1,10 @@
 #Desafios do Arnaldo
 
 # 1 - Copie o Passo 4 e expanda Sibiu à mão (Linha 38)
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from Mapa import mapa_romenia, heuristica_bucareste
 

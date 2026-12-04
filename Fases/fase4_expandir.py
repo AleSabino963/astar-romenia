@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*
 # fase4_expandir.py — Fase 4: transformar a expansão em função e repetir à mão.
 # Rode com:  python fase4_expandir.py
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 # ----- PASSO 1: importar os dados ----
 from Mapa import mapa_romenia, heuristica_bucareste

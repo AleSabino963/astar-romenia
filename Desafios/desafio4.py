@@ -2,6 +2,10 @@
 
 # 1 - Troque [1, 2, 3] por range(1, 7). Na rodada 6 sai Bucharest com f = 418 e mesmo assim o programa continua expandindo. O que está faltando?
 # R: Está faltando uma condição para parar o loop, uma que indique a chegada ao destino
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from Mapa import mapa_romenia, heuristica_bucareste
 
